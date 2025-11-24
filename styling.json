@@ -1,0 +1,353 @@
+[
+    {
+        "id":1,
+        "name":"EverPure",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/conditioner/sulfate-free-bond-strengthening-conditioner/conditioner-68-fl-oz/15-01-24/071249406922-t1-v2.png?h=512&w=220&la=en-US&hash=26D961FF72E6E3BD496A47EA1C6C7EAD",
+        "description":"Sulfate free bond repair conditioner with citric acid",
+        "price":"$10.99"
+    },
+    {
+        "id":2,
+        "name":"Elnett",
+        "image":"https://m.media-amazon.com/images/I/71LWnMJspML.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg",
+        "description":"Anti frizz slick back hair styling cream",
+        "price":"$15.99"
+    },
+    {
+        "id":3,
+        "name":"EverPure",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/hair-serum/ever-pure-bond-repair-oil-in-serum/071249690185-_t1.png",
+        "description":"Bond repair oil in serum",
+        "price":"$12.99"
+    },
+    {
+        "id":4,
+        "name":"EverPure",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/shampoo/everpure-sulfate-free-bond-strengthening-color-care-shampoo/15-01-24/071249406915_t1.png",
+        "description":"Sulfate free bond repair shampoo with citric acid",
+        "price":"$10.99"
+    },
+    {
+        "id":5,
+        "name":"EverPure",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-EverPure-Glossing-Adult-Shampoo-6-8-fl-oz_28e485cc-8199-4a65-81e6-532485668081.aa25dfbea426c1ac8c241b4dc6271c46.jpeg",
+        "description":"Sulfate free glossing shampoo",
+        "price":"$10.99"
+    },
+    {
+        "id":6,
+        "name":"EverPure",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/conditioner/ever-pure-sulfate-free-glossing-conditioner/071249689691_t1.png",
+        "description":"Sulfate free glossing conditioner",
+        "price":"$10.99"
+    },
+    {
+        "id":7,
+        "name":"EverPure",
+        "image":"https://m.media-amazon.com/images/I/81Z2eV2n3LL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg",
+        "description":"Sulfate free glossing shampoo and conditioner kit",
+        "price":"$19.99"
+    },
+    {
+        "id":8,
+        "name":"EverPure",
+        "image":"https://media.ulta.com/i/ulta/2633806?w=500&h=500",
+        "description":"Sulfate free glossign 5 min lamination hair mask",
+        "price":"$12.99"
+    },
+    {
+        "id":9,
+        "name":"Elvive",
+        "image":"https://m.media-amazon.com/images/I/513b2VLmXnL.jpg",
+        "description":"Hyaluron + pure purifying shampoo for oily hair",
+        "price":"$6.99"
+    },
+    {
+        "id":10,
+        "name":"EverPure",
+        "image":"https://pics.walgreens.com/prodimg/617782/900.jpg",
+        "description":"Sulfate free purple shampoo for toning blonde bleached hair",
+        "price":"$10.99"
+    },
+    {
+        "id":11,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/kit/elvive-total-repair-5-repairing-shampoo-and-repairing-conditioner-set/elvive-total-repair-5-repairing-shampoo-and-repairing-conditioner-set/new-assets-0925/071249420287_t1-new.png",
+        "description":"Total repair 5 repairing shampoo & repairing conditioner",
+        "price":"$19.98"
+    },
+    {
+        "id":12,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/kit/hyaluron-plump-hydrating-shampoo-conditioner-kit/image-11-03-2025/071249679432-t1.png",
+        "description":"Hyaluron plump hydrating shampoo conditioner for dry hair",
+        "price":"$17.98"
+    },
+    {
+        "id":13,
+        "name":"EverPure",
+        "image":"https://pics.walgreens.com/prodimg/617783/900.jpg",
+        "description":"Sulfate Free Purple Conditioner for toning blonde hair",
+        "price":"$10.99"
+    },
+    {
+        "id":14,
+        "name":"Elvive",
+        "image":"https://m.media-amazon.com/images/I/61YdUs67xmL._SL1500_.jpg",
+        "description":"Total repair 5 ceramidd recharge leave in conditioner",
+        "price":"$8.99"
+    },
+    {
+        "id":15,
+        "name":"Elvive",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-Elv-Glycolic-13-5oz-Shampoo_6a0b3eff-a664-43b7-8a0b-1a0a4969cb1c.aeb5edba9cf2b9e6fe07345b5ee5d5ae.jpeg",
+        "description":"Glycolic + Gloss shine boosting shampoo",
+        "price":"$6.99"
+    },
+    {
+        "id":16,
+        "name":"Elvive",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-Elv-Glycolic-4-3oz-Serum_9b5faece-9e4a-4b4b-8d8b-723c0dc00b25.33ba4a263593f3d2179f1adc195e99e9.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "description":"Glycolic + Gloss high shine leave in serum",
+        "price":"$8.99"
+    },
+    {
+        "id":17,
+        "name":"EverPure",
+        "image":"",
+        "description":"Bond strengthening pre shampoo treatment",
+        "price":"$12.99"
+    },
+    {
+        "id":18,
+        "name":"Elvive",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-EverPure-Sulfate-Free-Bond-Repair-Pre-Shampoo-Treatment-for-All-Hair-Types-5-1-fl-oz_04f19765-fa29-40b8-ba7b-852c69300bf3.b0e79a6991a317d5b7a890a8663c9a9c.jpeg",
+        "description":"Hyaluron + Pure oil erasing serum for oilu hair",
+        "price":"$10.99"
+    },
+    {
+        "id":19,
+        "name":"EverPure",
+        "image":"https://www.lorealparis.ca/-/media/project/loreal/brand-sites/oap/americas/ca/packshot/packshot/071249680629_packshot_front_website.png",
+        "description":"Sulfate free clarifying shampoo with antioxidants(17%)",
+        "price":"$10.99"
+    },
+    {
+        "id":20,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/conditioner/everpure-clarify-restore-conditioner/071249680636-t1-v2.png",
+        "description":"Sulfate free restoring conditioner with antioxidants(14%)",
+        "price":"$10.99"
+    },
+    {
+        "id":21,
+        "name":"Elnett",
+        "image":"https://m.media-amazon.com/images/I/61Xx+pecrwL._AC_UF1000,1000_QL80_.jpg",
+        "description":"Elnett satin extra strong hold classic haispray",
+        "price":"$14.99"
+    },
+    {
+        "id":22,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/shampoo/elvive-total-repair-5-repairing-shampoo/total-repair-5-repairing-shampoo-126-oz/new-assets-0925/071249207307_t1-new.png",
+        "description":"Total repair 5 Repairing shampoo",
+        "price":"$6.49"
+    },
+    {
+        "id":23,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/shampoo/hyaluron-plump-hydrating-shampoo-paraben-free/2025-assets/071249665671/071249665671_01-new.png",
+        "description":"Hyaluron + Plump hydrating shampoo paraben free",
+        "price":"$6.49"
+    },
+     {
+        "id":24,
+        "name":"Elvive",
+        "image":"https://m.media-amazon.com/images/I/61vVrI8rNnL.jpg",
+        "description":"Hyaluron + Plump flash hydration wonder water,sulfate free",
+        "price":"$10.99"
+    },
+     {
+        "id":25,
+        "name":"Elvive",
+        "image":"https://images-fe.ssl-images-amazon.com/images/I/71B-oHNoALL._AC_UL210_SR210,210_.jpg",
+        "description":"Total Repair 5 damage erasing balm rinse out treatment,8.5 fl oz",
+        "price":"$8.99"
+    },
+     {
+        "id":26,
+        "name":"Elvive",
+        "image":"https://images-eu.ssl-images-amazon.com/images/I/71sts4OegwL._AC_UL210_SR210,210_.jpg",
+        "description":"Total Repair 5 power restore multi use tretment,23 fl oz",
+        "price":"$12.99"
+    },
+     {
+        "id":27,
+        "name":"EverPure",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-EverPure-Moisture-Sulfate-Free-Shampoo-for-Dry-Hair-8-5-fl-oz_3e2fa2b5-68f3-44cc-8bee-350a8b44b1c4.ba801dfc2b3127cf4850888e9bc9caf6.jpeg",
+        "description":"Sulfate free moisture shampoo for hydrating dry hair",
+        "price":"$10.99"
+    },
+     {
+        "id":28,
+        "name":"EverPure",
+        "image":"",
+        "description":"Sulfate free moisture conditioner for hydrating dry hair",
+        "price":"$10.99"
+    },
+     {
+        "id":29,
+        "name":"EverPure",
+        "image":"https://m.media-amazon.com/images/I/61wefZxO9gL.jpg",
+        "description":"Sulfate free moisture conditioner for hydrating dry hair",
+        "price":"$10.99"
+    },
+     {
+        "id":30,
+        "name":"EverPure",
+        "image":"https://target.scene7.com/is/image/Target/GUEST_7e8565c2-f711-462d-89c1-67571cf8c3b6",
+        "description":"Sulfate free blonde conditioner for brightenign blonde hair",
+        "price":"$10.99"
+    },
+     {
+        "id":31,
+        "name":"EverPure",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-EverPure-Sulfate-Free-Blonde-Shampoo-Brightening-8-5-fl-oz_1a8d08b1-eecf-4fff-a5fd-3520240fb3f2.d3de951ad8431f32d7b691ae801a234b.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "description":"Sulfate free blonde shampoo for brigtening blonde hair",
+        "price":"$10.99"
+    },
+     {
+        "id":32,
+        "name":"EverPure",
+        "image":"https://m.media-amazon.com/images/I/7159nX0LhOL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg",
+        "description":"Everpure silver care shampoo,for gray hair",
+        "price":"$10.99"
+    },
+     {
+        "id":33,
+        "name":"EverPure",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/kit/everpure-clarify-restore-kit/071249688656-t1-v2.png",
+        "description":"Everpure clarify and restore kit",
+        "price":"$19.98"
+    },
+     {
+        "id":34,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/hair-treatments/elvive-dream-lengths-curls-dreamy-curls-cream-paraben-free/dream-lengths-curls-dreamy-curls-cream-paraben-free/071249651049-t1.png",
+        "description":"Dream Lenghts curls leave in conditioner",
+        "price":"$7.99"
+    },
+     {
+        "id":35,
+        "name":"Elvive",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-Elvive-Hyaluron-Plump-Moisture-Plump-Serum-Spray-4-4-fl-oz_e3063b44-7a82-45ad-97e6-182b1b9ec7d6.7cd09f7362a1647b2ebf795c5e59bd82.jpeg?odnHeight=768&odnWidth=768&odnBg=FFFFFF",
+        "description":"Hyaluorn + Plump moisture plump serum,paraben free",
+        "price":"$7.99"
+    },
+     {
+        "id":36,
+        "name":"Elnett",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-style/hair-spray/elnett-satin-hairspray-extra-strong-hold-travel-size/071249153772-t1-new.png",
+        "description":"Satin extra strong hold hairspray travel size spray",
+        "price":"$6.99"
+    },
+     {
+        "id":37,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/shampoo/elvive-color-vibrancy-protecting-shampoo/color-vibrancy-protecting-shampoo-126-oz/071249207277_t1-new.png",
+        "description":"Color vibrancy protecting shampoo",
+        "price":"$6.49"
+    },
+     {
+        "id":38,
+        "name":"Elvive",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjuN77RxL-uHPLFeCrU-9kzxSc21YBEllWBg&s",
+        "description":"8 second wonder water lamellar hair treatment",
+        "price":"$10.99"
+    },
+     {
+        "id":39,
+        "name":"Elvive",
+        "image":"https://i5.walmartimages.com/seo/L-Oreal-Paris-Elvive-Dream-Lengths-Heat-Slayer-Pre-Iron-Spray-Leave-In-4-4-oz_06ec3fc2-1c80-49e5-a1ec-0f4604cf0618.054dbba4248d27eee0c2af45a0bd8c26.jpeg",
+        "description":"Dream lengths heat slayer leave in",
+        "price":"$7.99"
+    },
+     {
+        "id":40,
+        "name":"Elvive",
+        "image":"https://m.media-amazon.com/images/I/71SPVd9WotL.jpg_BO30,255,255,255_UF900,850_SR1910,1000,0,C_QL100_.jpg",
+        "description":"Dream lengths 8 second wonder water lamellar rinse out",
+        "price":"$10.99"
+    },
+     {
+        "id":41,
+        "name":"EverPure",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQNuit0FJbGmvgdIcSOZf9WYtpcbNLaQTW2Q&s",
+        "description":"Sulfate free anti brass purple mask treatment",
+        "price":"$12.99"
+    },
+     {
+        "id":42,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/kit/elvive-extraordinary-clay-rebalancing-shampoo-and-rebalancing-conditioner-set/elvive-extraordinary-clay-rebalancing-shampoo-and-rebalancing-conditioner-set/071249645642_t1-v5.png",
+        "description":"Elvive extraordinary clay rebalancing shampoo and rebalancing",
+        "price":"$16.99"
+    },
+     {
+        "id":43,
+        "name":"EverPure",
+        "image":"https://www.ubuy.com.kh/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvODFWS0JjRFE3MEwuX1NMMTUwMF8uanBn.jpg",
+        "description":"Ever pure purple shampoo & conditioner kit",
+        "price":"$19.98"
+    },
+    {
+        "id":44,
+        "name":"Elvive",
+        "image":"https://www.lorealparisusa.com/-/media/project/loreal/brand-sites/oap/americas/us/products/hair-care/shampoo/elvive-color-vibrancy-purple-shampoo-for-color-treated-hair/03600523826940_t1-2.png",
+        "description":"Color vibarancy purple shampoo for color treated hair",
+        "price":"$6.49"
+    },
+    {
+        "id":45,
+        "name":"Advanced Hairstyle",
+        "image":"https://i5.walmartimages.com/seo/Loreal-Paris-Advanced-Hairstyle-Lock-It-Weather-Control-Hairspray-8-25-Oz-2-Pack_089dc08d-7679-4dac-b10d-5248de5367bf.450eed31cc80a757bb196b088d27e46f.jpeg",
+        "description":"Lock it weather control hairspray",
+        "price":"$8.99"
+    },
+    {
+        "id":46,
+        "name":"Studio Line",
+        "image":"https://images-fe.ssl-images-amazon.com/images/I/71iGaA4MV4L._AC_UL600_SR600,600_.jpg",
+        "description":"Above it all Invisi gel max hold",
+        "price":"$4.99"
+    },
+    {
+        "id":47,
+        "name":"Studio Line",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1GSaR5nSH-XRqj2iB5XYSN_2pVOM2U_aslA&s",
+        "description":"Head lock mega gel extreme hold",
+        "price":"$4.99"
+    },
+    {
+        "id":48,
+        "name":"Elvive",
+        "image":"https://m.media-amazon.com/images/I/819O-EN6FNL._SL1500_.jpg",
+        "description":"Color vibrancy protecting conditioner with anti oxidants",
+        "price":"$6.49"
+    },
+    {
+        "id":49,
+        "name":"Studio Line",
+        "image":"https://images.albertsons-media.com/is/image/ABS/152050513-C1N1?$ng-ecom-pdp-desktop$&defaultImage=Not_Available",
+        "description":"Clear minded clean gel strong hold",
+        "price":"$4.99"
+    },
+    {
+        "id":50,
+        "name":"Advanced Hairstyle",
+        "image":"https://i.ebayimg.com/images/g/tP0AAOSwkWVjTp7-/s-l400.png",
+        "description":"Boost it volume inject mousse",
+        "price":"$6.99"
+    }
+   
+]
